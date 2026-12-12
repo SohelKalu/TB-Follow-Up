@@ -1,0 +1,6 @@
+{
+  "name": "TB Follow Up",
+  "description": "Precision date calculator that computes exact target dates 56 days (8 weeks) and 168 days (24 weeks) from any chosen date.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

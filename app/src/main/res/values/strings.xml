@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">TB Follow Up</string>
+    <string name="app_subtitle">IP &amp; CP Follow-Up Date Calculator</string>
+
+    <!-- Start Date Section -->
+    <string name="start_date_section_label">START DATE</string>
+    <string name="action_pick_date">Calendar</string>
+    <string name="action_today">Today</string>
+    <string name="action_prev_day">Previous day</string>
+    <string name="action_next_day">Next day</string>
+    <string name="action_share_summary">Share summary</string>
+    <string name="action_cycle_format">Change date format</string>
+    <string name="header_artwork_description">Geometric orbital calendar illustration</string>
+
+    <!-- Dialog Actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+
+    <!-- Milestone Cards -->
+    <string name="milestone_56_title">IP Follow up</string>
+    <string name="milestone_168_title">CP Follow up</string>
+
+    <!-- Add Patient Feature -->
+    <string name="action_add_patient">Add Patient</string>
+    <string name="add_patient_dialog_title">Add Patient</string>
+    <string name="add_patient_name_label">Patient Name</string>
+    <string name="add_patient_name_placeholder">Enter patient full name</string>
+    <string name="add_patient_start_date_label">Treatment Start Date</string>
+    <string name="add_patient_select_date">Select Date</string>
+    <string name="add_patient_alarm_time_label">Reminder Alarm Time</string>
+    <string name="add_patient_alarm_time_sub">IP (+56d) &amp; CP (+168d) alert</string>
+    <string name="action_edit_time">Edit Time</string>
+    <string name="add_patient_time_picker_title">Set Reminder Alarm Time</string>
+    <string name="action_switch_to_keyboard_time">Switch to text input for time</string>
+    <string name="action_switch_to_clock_time">Switch to clock dial for time</string>
+    <string name="add_patient_alarm_note">Follow-up reminder alarms will be set for %1$s on both IP (+56d) and CP (+168d) dates.</string>
+    <string name="add_patient_save_action">Save &amp; Set Alarm</string>
+    <string name="error_patient_name_empty">Please enter the patient name.</string>
+    <string name="error_patient_name_too_long">Patient name must be 100 characters or fewer.</string>
+
+    <!-- Patient List -->
+    <string name="patients_empty_title">No patients added yet</string>
+    <string name="patients_empty_tip">Tap Add Patient above to save a patient and set automatic 56-day (IP) and 168-day (CP) follow-up reminders.</string>
+    <string name="patient_start_prefix">Start: %1$s</string>
+    <string name="patient_ip_prefix">IP: %1$s</string>
+    <string name="patient_cp_prefix">CP: %1$s</string>
+    <string name="action_delete_patient">Delete patient</string>
+    <string name="alarm_active_desc">Follow-up reminders scheduled</string>
+    <string name="snackbar_patient_saved_both">Saved %1$s · IP &amp; CP alarms set for %2$s</string>
+    <string name="snackbar_patient_saved_one">Saved %1$s · 1 upcoming alarm set for %2$s</string>
+    <string name="snackbar_patient_saved_past">Saved %1$s · Follow-up dates are in the past</string>
+    <string name="snackbar_patient_deleted">Removed %1$s and cancelled alarms</string>
+    <string name="snackbar_notification_denied">Patient saved. Enable Notifications in Settings to receive alarm alerts.</string>
+
+    <!-- Notification Channel & Alarm Text -->
+    <string name="notification_channel_name">TB Follow-Up Reminders</string>
+    <string name="notification_channel_description">Alerts for patient IP (56-day) and CP (168-day) TB follow-up appointments.</string>
+    <string name="notification_ip_title">IP Follow up Reminder</string>
+    <string name="notification_cp_title">CP Follow up Reminder</string>
+    <string name="notification_ip_body">Follow up due today for %1$s (56 days from start %2$s).</string>
+    <string name="notification_cp_body">Follow up due today for %1$s (168 days from start %2$s).</string>
+
+    <!-- Share Template -->
+    <string name="share_chooser_title">Share TB Follow Up Dates</string>
+    <string name="share_summary_body">TB Follow Up Dates\nStart Date: %1$s (%2$s)\nIP Follow up (+56 days): %3$s (%4$s)\nCP Follow up (+168 days): %5$s (%6$s)</string>
+</resources>
