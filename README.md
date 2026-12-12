@@ -1,0 +1,1 @@
+This application is designed to support frontline health workers in managing follow-ups for tuberculosis (TB) patients. It helps ensure timely reminders for scheduled visits, treatment continuity, and adherence monitoring, with the goal of reducing missed follow-ups and treatment dropouts.
